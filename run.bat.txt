@@ -1,0 +1,18 @@
+@echo off
+echo Starting Next.js development server...
+echo.
+
+REM Move to the directory where this BAT file is located
+cd d %~dp0
+
+REM Start npm run dev in a new window
+start cmd k npm run dev
+
+REM Wait for Next.js to start
+timeout t 8  nul
+
+REM Open browser
+start httplocalhost3000
+
+echo.
+echo Server started. Opening browser...

@@ -1,0 +1,66 @@
+[
+  {
+    "sNo": 1,
+    "date": "26 Dec",
+    "particulars": "Recieved From Sirisha Mam GPay",
+    "transactionType": "Cash In",
+    "amount": 3000,
+    "balance": 3000
+  },
+  {
+    "sNo": 2,
+    "date": "26 Dec",
+    "particulars": "Parking Gate IN Flex at KT (23x4 F)",
+    "transactionType": "Cash Out",
+    "amount": 1000,
+    "balance": 2000
+  },
+  {
+    "sNo": 3,
+    "date": "26 Dec",
+    "particulars": "Parking Gate Flex IN Pasting",
+    "transactionType": "Cash Out",
+    "amount": 600,
+    "balance": 1400
+  },
+  {
+    "sNo": 4,
+    "date": "26 Dec",
+    "particulars": "Petrol -5L",
+    "transactionType": "Cash Out",
+    "amount": 551,
+    "balance": 849
+  },
+  {
+    "sNo": 5,
+    "date": "28 Dec",
+    "particulars": "Front Gate Flex-2N Pasting",
+    "transactionType": "Cash Out",
+    "amount": 500,
+    "balance": 349
+  },
+  {
+    "sNo": 6,
+    "date": "29 Dec",
+    "particulars": "Front Gate Flex-2N (15X4+10x10 F)",
+    "transactionType": "Cash Out",
+    "amount": 1750,
+    "balance": -1401
+  },
+  {
+    "sNo": 7,
+    "date": "29 Dec",
+    "particulars": "Recieved From Sirisha Mam GPay",
+    "transactionType": "Cash In",
+    "amount": 3000,
+    "balance": 1599
+  },
+  {
+    "sNo": 8,
+    "date": "29 Dec",
+    "particulars": "Parking Gate IN Flex at KT (23x4 F) Re-Design",
+    "transactionType": "Cash Out",
+    "amount": 1000,
+    "balance": 599
+  }
+]
